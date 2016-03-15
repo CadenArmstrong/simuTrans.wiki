@@ -34,3 +34,13 @@ To calculate the effective gravity at a coordinates in sky plane (x,y), need to 
 ``ggraveq=pow((1-f),2)`` is the gravity at equator (not taken into account rotation) in units of gravity at pole.     
 
   
+
+Calculating flux in integration using Boltzmans equation
+
+``F = σT^4``
+
+Using ``F_pole = 1`` (For a uniform disc)
+
+``F / F_pole = (T/T_pole)^4``
+
+``F / F_pole = (g/g_pole)^(4*β)``
