@@ -25,7 +25,7 @@ The degree of gravity darkening effect is controlled by the following parameters
 
 **groteq** : the effective gravity due to rotation at equator in units of gravity at pole,
 
-``groteq=pow(Ω,2)*pow(Req,3)*pow((1-f),2)/G/Mstar``, Ω is the rotational rate of the star, G is the gravitational constant, Mstar is stellar mass. Pass this through in cgs units.  
+``groteq=pow(Ω,2)*pow(Req,3)*pow((1-f),2)/G/Mstar``, ``Ω=2pi/Prot`` is the rotational rate of the star, G is the gravitational constant, Mstar is stellar mass. Pass this through in cgs units.  
 
 To calculate the effective gravity at a coordinates in sky plane (x,y), need to supply the Zeipel model: 
 
